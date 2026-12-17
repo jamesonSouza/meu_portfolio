@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutorial - AutoFlow</title>
+  <meta name="description" content="Passo a passo para liberar todas as funções do AutoFlow: permissões, acesso completo pelo computador, desbloqueio automático, captura e gravação de toques.">
+  <meta name="theme-color" content="#0d0e12">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/autoflow/estilo.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <svg class="logo" viewBox="0 0 108 108" aria-hidden="true">
+      <defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8F72FF"/><stop offset="1" stop-color="#5A3BE0"/></linearGradient></defs>
+      <rect width="108" height="108" rx="26" fill="url(#lg)"/>
+      <path d="M30 82 L54 30 L78 82" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M38 64 H68 M61 56.5 L68.5 64 L61 71.5" fill="none" stroke="#00D1B2" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="54" cy="28" r="7" fill="#00D1B2"/>
+    </svg>
+    <div>
+      <div class="app">AutoFlow</div>
+      <div class="dev">Desenvolvido por JmsApplay</div>
+    </div>
+  </div>
+</header>
+<nav>
+  <div class="wrap">
+    <a href="/autoflow/tutorial" aria-current="page">Tutorial</a>
+    <a href="/autoflow/privacidade">Privacidade</a>
+    <a href="/autoflow/excluir-conta">Excluir dados</a>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap card">
+    <h1>Como liberar 100% do AutoFlow</h1>
+    <p class="date">Siga na ordem. Abra esta página <strong>no celular</strong>: os botões
+      <strong>Abrir</strong> levam direto para a tela certa do AutoFlow ou do Android.</p>
+
+    <div class="toc">
+      <a href="#essencial">1. Permissões essenciais<small>Sem elas os fluxos não rodam</small></a>
+      <a href="#opcional">2. Permissões opcionais<small>Liberam ações específicas</small></a>
+      <a href="#acesso-completo">3. Acesso completo<small>Uma vez, com um computador</small></a>
+      <a href="#desbloqueio">4. Desbloqueio automático<small>Fluxos com a tela bloqueada</small></a>
+      <a href="#toques">5. Capturar e gravar toques<small>Clicar em botões de outros apps</small></a>
+      <a href="#fabricantes">6. Xiaomi, Samsung, Motorola...<small>Para o sistema não fechar o app</small></a>
+      <a href="#problemas">7. Problemas comuns<small>O que fazer quando algo falha</small></a>
+    </div>
+  </div>
+
+  <!-- ===================================================== 1 -->
+  <div class="wrap card">
+    <h2 id="essencial">1. Permissões essenciais</h2>
+    <p>Dentro do app, tudo isso também está em <strong>Sistema</strong>, com o estado de cada item.</p>
+
+    <div class="perm">
+      <div><strong>Acessibilidade <span class="badge">essencial</span></strong>
+        <small>É o que permite ao AutoFlow tocar em botões, ligar NFC/Wi-Fi/dados pelos interruptores
+          do sistema e saber qual app está aberto. Procure <strong>AutoFlow</strong> na lista e
+          ative.</small></div>
+      <a class="button" href="intent://perm/acessibilidade#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a>
+    </div>
+
+    <div class="note warning">
+      <strong>Apareceu "Configuração restrita" ou o botão está cinza?</strong> No Android 13 ou
+      mais novo, apps instalados fora da Play Store precisam de uma liberação extra:
+      <ol class="steps" style="margin:10px 0 0">
+        <li>Abra as <strong>informações do app</strong> AutoFlow
+          (<a href="intent://abrir/info-app#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">abrir</a>);</li>
+        <li>Toque no menu <strong>&#8942;</strong> no canto de cima;</li>
+        <li>Escolha <strong>Permitir configurações restritas</strong> e confirme;</li>
+        <li>Volte e ative a Acessibilidade de novo.</li>
+      </ol>
+    </div>
+
+    <div class="perm">
+      <div><strong>Acesso às notificações <span class="badge">essencial</span></strong>
+        <small>Para fluxos do tipo "quando chegar mensagem do WhatsApp/Telegram" e para responder
+          automaticamente.</small></div>
+      <a class="button" href="intent://perm/notificacoes#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a>
+    </div>
+
+    <div class="perm">
+      <div><strong>Mostrar notificações</strong>
+        <small>O AutoFlow mostra uma notificação fixa enquanto o motor está ativo, e os avisos dos
+          seus fluxos.</small></div>
+      <a class="button" href="intent://perm/alertas#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a>
+    </div>
+
+    <div class="perm">
+      <div><strong>Bateria sem restrições <span class="badge">essencial</span></strong>
+        <small>Sem isso o Android pode "adormecer" o app e os fluxos param de rodar.</small></div>
+      <a class="button" href="intent://perm/bateria#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a>
+    </div>
+
+    <div class="perm">
+      <div><strong>Alarmes e lembretes</strong>
+        <small>Para fluxos com horário marcado dispararem no minuto exato.</small></div>
+      <a class="button" href="intent://perm/alarmes#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a>
+    </div>
+  </div>
+
+  <!-- ===================================================== 2 -->
+  <div class="wrap card">
+    <h2 id="opcional">2. Permissões opcionais</h2>
+    <p>Só são necessárias se você usar as ações correspondentes.</p>
+
+    <div class="perm">
+      <div><strong>Sobrepor a outros apps</strong>
+        <small>Acender a tela pelos fluxos e mostrar a barra de captura e de gravação.</small></div>
+      <a class="button ghost" href="intent://perm/sobreposicao#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a>
+    </div>
+    <div class="perm">
+      <div><strong>Acesso ao uso</strong>
+        <small>Reserva para saber qual app está aberto se a Acessibilidade cair.</small></div>
+      <a class="button ghost" href="intent://perm/uso#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a>
+    </div>
+    <div class="perm">
+      <div><strong>Modificar configurações do sistema</strong>
+        <small>Ações que mudam ajustes do sistema, como brilho.</small></div>
+      <a class="button ghost" href="intent://perm/escrita#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a>
+    </div>
+    <div class="perm">
+      <div><strong>Administrador do dispositivo</strong>
+        <small>Outra forma de bloquear a tela, caso a Acessibilidade não consiga.</small></div>
+      <a class="button ghost" href="intent://perm/admin#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a>
+    </div>
+    <div class="perm">
+      <div><strong>Acesso ao Não perturbe</strong>
+        <small>Para fluxos que ligam ou desligam o modo Não perturbe.</small></div>
+      <a class="button ghost" href="intent://perm/nao-perturbe#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a>
+    </div>
+  </div>
+
+  <!-- ===================================================== 3 -->
+  <div class="wrap card">
+    <h2 id="acesso-completo">3. Acesso completo (permissão de escrita, com computador)</h2>
+    <p>O Android reserva algumas funções para apps do sistema. Com um computador, você libera uma
+      permissão especial chamada <strong>escrita de configurações seguras</strong>. É feito
+      <strong>uma única vez</strong>, vale mesmo depois de reiniciar o celular e só é perdida se
+      você desinstalar o AutoFlow. Outros apps de automação, como o MacroDroid, usam o mesmo
+      método.</p>
+
+    <div class="note tip">
+      <strong>O que muda com o acesso completo:</strong>
+      <ul style="margin:6px 0 0">
+        <li><strong>NFC instantâneo</strong>: liga e desliga sem abrir nenhuma tela, até com o
+          celular bloqueado;</li>
+        <li><strong>Acessibilidade que se religa sozinha</strong>: se o sistema desligar a
+          Acessibilidade do AutoFlow, o app a reativa.</li>
+      </ul>
+      Sem o acesso completo tudo continua funcionando: o AutoFlow só passa a usar a
+      Acessibilidade, abrindo a tela por um instante.
+    </div>
+
+    <h3>Passo A: ativar as opções do desenvolvedor (no celular)</h3>
+    <ol class="steps">
+      <li>Abra <strong>Sobre o telefone</strong>
+        <a class="button ghost" href="intent://abrir/sobre#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a></li>
+      <li>Toque <strong>7 vezes</strong> em <strong>Número da versão</strong> (na Samsung fica em
+        Informações do software; na Xiaomi, em <strong>Versão do MIUI/HyperOS</strong>). Digite o
+        PIN se pedir. Aparece "Você agora é um desenvolvedor";</li>
+      <li>Abra as <strong>Opções do desenvolvedor</strong> e ative <strong>Depuração USB</strong>
+        <a class="button ghost" href="intent://abrir/desenvolvedor#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a></li>
+    </ol>
+
+    <h3>Passo B: preparar o computador</h3>
+    <ol class="steps">
+      <li>Baixe as <strong>Ferramentas da plataforma do Android</strong> (oficial do Google):
+        <br><a class="button ghost" href="https://dl.google.com/android/repository/platform-tools-latest-windows.zip">Windows</a>
+        <a class="button ghost" href="https://dl.google.com/android/repository/platform-tools-latest-darwin.zip">Mac</a>
+        <a class="button ghost" href="https://dl.google.com/android/repository/platform-tools-latest-linux.zip">Linux</a></li>
+      <li>Extraia o arquivo .zip. Vai aparecer a pasta <strong>platform-tools</strong>;</li>
+      <li>Abra um terminal dentro dela. No Windows: abra a pasta, clique na barra de endereço,
+        digite <code>cmd</code> e aperte Enter.</li>
+    </ol>
+
+    <h3>Passo C: conectar e liberar</h3>
+    <ol class="steps">
+      <li>Ligue o celular no computador com o cabo USB. No celular, se aparecer
+        <strong>"Permitir depuração USB?"</strong>, marque "Sempre permitir" e toque em
+        <strong>Permitir</strong>;</li>
+      <li>No terminal, cole e rode este comando:
+        <div class="cmd"><span id="cmd">adb shell pm grant com.jmsapplay.auto_flow android.permission.WRITE_SECURE_SETTINGS</span><button type="button" onclick="copyCmd(this)">Copiar</button></div>
+        Se der certo, o comando <strong>não mostra nada</strong>. No Mac ou Linux, use
+        <code>./adb</code> no lugar de <code>adb</code>;</li>
+      <li>Volte ao AutoFlow &rarr; <strong>Sistema</strong> e toque em <strong>Já rodei,
+        verificar</strong>. O modo muda para <strong>ADB (permissão avançada)</strong>
+        <a class="button accent" href="intent://abrir/sistema#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir o Sistema</a></li>
+    </ol>
+    <p>Pronto: pode desconectar o cabo e, se quiser, desligar a Depuração USB.</p>
+
+    <div class="note warning">
+      <strong>Mensagens de erro comuns:</strong>
+      <ul style="margin:6px 0 0">
+        <li><code>no devices/emulators found</code>: o cabo só carrega ou a Depuração USB está
+          desligada. Troque o cabo, ative a depuração e aceite o aviso no celular;</li>
+        <li><code>unauthorized</code>: desbloqueie o celular e toque em <strong>Permitir</strong> no
+          aviso;</li>
+        <li>Na Xiaomi aparece erro de segurança: nas Opções do desenvolvedor ative também
+          <strong>Depuração USB (configurações de segurança)</strong>.</li>
+      </ul>
+    </div>
+
+    <p><strong>Celular com root?</strong> Não precisa de computador: em
+      <strong>Sistema</strong>, toque em <strong>Usar root</strong> e autorize no seu gerenciador
+      de root. O AutoFlow libera o acesso completo sozinho.</p>
+  </div>
+
+  <!-- ===================================================== 4 -->
+  <div class="wrap card">
+    <h2 id="desbloqueio">4. Desbloqueio automático</h2>
+    <p>Para fluxos que precisam usar o celular bloqueado (por exemplo: chega uma mensagem, o
+      AutoFlow desbloqueia, abre um app, toca em botões e bloqueia de novo):</p>
+    <ol class="steps">
+      <li>Abra <strong>Sistema</strong> &rarr; <strong>Desbloqueio automático</strong>
+        <a class="button ghost" href="intent://abrir/sistema#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir</a></li>
+      <li>Toque em <strong>Cadastrar PIN/senha</strong> e digite o mesmo PIN que você usa para
+        desbloquear. Ele fica criptografado e não sai do celular;</li>
+      <li>No fluxo, use as ações <strong>Desbloquear a tela</strong> no começo e
+        <strong>Bloquear a tela</strong> no fim. Na tela inicial do app há um modelo pronto:
+        <strong>Mensagem do WhatsApp com a tela apagada</strong>.</li>
+    </ol>
+    <div class="note">
+      <ul style="margin:0">
+        <li>Funciona com <strong>PIN</strong> ou <strong>senha</strong>. Desenho (padrão) não é
+          suportado;</li>
+        <li>Por segurança, se o PIN for recusado uma vez, o AutoFlow <strong>para de tentar</strong>
+          até você salvá-lo de novo, para nunca travar o celular por excesso de tentativas;</li>
+        <li>Mudou o PIN do celular? Atualize também no AutoFlow.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===================================================== 5 -->
+  <div class="wrap card">
+    <h2 id="toques">5. Capturar botões e gravar toques</h2>
+
+    <h3>Capturar um botão</h3>
+    <ol class="steps">
+      <li>No fluxo, adicione <strong>Clicar em elemento</strong> e toque em
+        <strong>Capturar na tela</strong>;</li>
+      <li>O AutoFlow sai da frente e mostra uma barra. Abra o app e a tela onde está o botão;</li>
+      <li>Toque em <strong>Capturar</strong> na barra e depois no botão. O toque <strong>não é
+        enviado</strong> ao app, então nada acontece de verdade;</li>
+      <li>O botão fica contornado e aparece o nome dele. Toque em <strong>Usar</strong>.</li>
+    </ol>
+
+    <h3>Gravar uma sequência de toques</h3>
+    <ol class="steps">
+      <li>No fluxo, toque em <strong>Gravar toques</strong> (embaixo de "Adicionar ação");</li>
+      <li>Use o celular normalmente: abra o app, toque nos botões, digite. Cada passo é anotado,
+        na ordem. Aqui os toques <strong>acontecem de verdade</strong>;</li>
+      <li>Para voltar uma tela, use o botão <strong>Voltar</strong> da barra (o voltar do celular
+        não é gravado). Tocar no texto "Gravando" move a barra para cima ou para baixo;</li>
+      <li>Toque em <strong>Concluir</strong>. Os passos entram no fluxo; revise e use
+        <strong>Testar</strong> em cada um.</li>
+    </ol>
+    <div class="note tip">Senhas digitadas durante a gravação <strong>nunca</strong> são gravadas.
+      Botões são encontrados pelo nome, então o fluxo continua funcionando mesmo se o botão mudar de
+      lugar.</div>
+  </div>
+
+  <!-- ===================================================== 6 -->
+  <div class="wrap card">
+    <h2 id="fabricantes">6. Xiaomi, Samsung, Motorola e outros</h2>
+    <p>Alguns fabricantes fecham apps em segundo plano para economizar bateria. Além da
+      <a href="intent://perm/bateria#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">bateria sem restrições</a>:</p>
+    <ul>
+      <li><strong>Xiaomi / Redmi / POCO</strong>: em Informações do app &rarr; ative
+        <strong>Início automático</strong> e, em Economia de bateria, escolha
+        <strong>Sem restrições</strong>;</li>
+      <li><strong>Samsung</strong>: Configurações &rarr; Bateria &rarr; Limites de uso em segundo
+        plano &rarr; adicione o AutoFlow em <strong>Apps que nunca suspendem</strong>;</li>
+      <li><strong>Motorola</strong>: em Informações do app &rarr; Bateria, escolha
+        <strong>Sem restrições</strong>;</li>
+      <li>Nos <strong>Recentes</strong>, mantenha o AutoFlow travado (ícone de cadeado), se o seu
+        celular tiver essa opção.</li>
+    </ul>
+    <p>Guia por marca e modelo (em inglês):
+      <a href="https://dontkillmyapp.com" target="_blank" rel="noopener">dontkillmyapp.com</a>.</p>
+    <p><a class="button ghost" href="intent://abrir/info-app#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Abrir informações do app</a></p>
+  </div>
+
+  <!-- ===================================================== 7 -->
+  <div class="wrap card">
+    <h2 id="problemas">7. Problemas comuns</h2>
+    <h3>A Acessibilidade desligou sozinha</h3>
+    <p>Acontece quando o sistema fecha o app à força ou depois de uma atualização. Ative de novo em
+      <a href="intent://perm/acessibilidade#Intent;scheme=autoflow;package=com.jmsapplay.auto_flow;end">Acessibilidade</a>.
+      Com o <a href="#acesso-completo">acesso completo</a> o AutoFlow religa sozinho.</p>
+    <h3>O fluxo não dispara</h3>
+    <ul>
+      <li>Veja o <strong>Histórico</strong> no app: ele mostra se o fluxo disparou e se alguma
+        condição impediu;</li>
+      <li>Confira se o fluxo está <strong>ativado</strong> e se as permissões do item 1 estão
+        verdes em <strong>Sistema</strong>;</li>
+      <li>Fluxos de notificação: o app precisa mostrar a notificação (não pode estar silenciada no
+        Android).</li>
+    </ul>
+    <h3>O NFC (ou Wi-Fi) abre uma tela por um instante</h3>
+    <p>É o funcionamento normal sem o acesso completo: o AutoFlow abre o interruptor e toca nele por
+      você. Com o <a href="#acesso-completo">acesso completo</a>, o NFC muda sem abrir nada.</p>
+    <h3>"Clicar em elemento" não encontra o botão</h3>
+    <p>Capture o botão de novo com <strong>Capturar na tela</strong> e aumente o
+      <strong>Aguardar até</strong> se o app demora a abrir.</p>
+    <h3>Ainda com dúvida?</h3>
+    <p>Escreva para <a href="mailto:jmsapplay@gmail.com?subject=Ajuda%20AutoFlow">jmsapplay@gmail.com</a>.</p>
+  </div>
+</main>
+
+<footer>&copy; 2026 JmsApplay. AutoFlow: automações do seu jeito.</footer>
+
+<script>
+  function copyCmd(btn) {
+    const text = document.getElementById('cmd').textContent;
+    navigator.clipboard.writeText(text).then(() => {
+      btn.textContent = 'Copiado!';
+      setTimeout(() => (btn.textContent = 'Copiar'), 2000);
+    });
+  }
+</script>
+</body>
+</html>
